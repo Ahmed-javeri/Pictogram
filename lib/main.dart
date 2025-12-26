@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'state/app_state.dart';
 import 'screens/home.dart';
+// dummy change for commit
 
 void main() {
   runApp(
